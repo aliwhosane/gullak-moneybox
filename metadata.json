@@ -1,0 +1,5 @@
+{
+  "name": "MoneyBox Savings Goal Tracker",
+  "description": "A simple application to create savings goals called 'MoneyBoxes'. Users can deposit or withdraw funds for each goal, track their progress with a visual progress bar, and view their transaction history. All data is stored locally in the browser.",
+  "requestFramePermissions": []
+}
